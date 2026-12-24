@@ -13,9 +13,7 @@
 | [Яндекс Wordstat](data/working/wordstat.csv) | Количество запросов по фразе |
 | [Google Trends](data/working/google_trends.csv) | Относительный индекс от 0 до 100 в рамках выгрузки |
 
-[Первичные CSV Google Trends](data/raw/google_trends) · [Реестр с датами выгрузки в Excel](documentation/sources_registry.xlsx) · [Реестр в CSV](documentation/sources_registry.csv)
 
-Реестр описывает первоначальный сбор. [Указатель расширенной выборки](documentation/working_sources.csv) связывает рабочие таблицы с источниками. Часть оригиналов доступна только по ссылкам. Поле source_file сохраняет путь в исходной коллекции. Для Wordstat опубликована рабочая таблица, отдельные исходные экспорты в комплекте отсутствуют.
 
 ## Как проследить одно наблюдение
 
