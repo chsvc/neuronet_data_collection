@@ -21,7 +21,7 @@
 
 ## Сбор данных
 
-[Методика](documentation/methodology.md) · [Скрипт сбора](scripts/collect_data.py) · [Параметры первого этапа](config.json)
+ [Скрипт сбора](scripts/collect_data.py) ·
 
 Для просмотра параметров в отдельном окружении Python
 
